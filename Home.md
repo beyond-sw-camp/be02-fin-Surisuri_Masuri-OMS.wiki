@@ -8,7 +8,7 @@
 [시스템 아키텍처 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/3.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 # 4. 기능 구현
-[기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS)
+[기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/4.-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
 # 5. 테스트 코드
 [기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS)
