@@ -1,4 +1,4 @@
-# 1. 프로젝트 정보
+# 1. Project Info
 [프로젝트 정보 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS)
 
 # 2. FrontEnd
