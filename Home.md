@@ -11,4 +11,4 @@
 [기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/4.-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
 # 5. 테스트 코드
-[기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS)
+[테스트 코드 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/5.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C)
