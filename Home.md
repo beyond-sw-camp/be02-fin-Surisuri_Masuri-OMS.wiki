@@ -1,5 +1,5 @@
 # 1. Project Info
-[프로젝트 정보 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS)
+[프로젝트 정보 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/1.-Intro)
 
 # 2. FrontEnd
 [ FrontEnd 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/2.-FrontEnd)
