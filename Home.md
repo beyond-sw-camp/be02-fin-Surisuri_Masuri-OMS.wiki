@@ -10,7 +10,7 @@
 # 4. CI/CD
 [ CI/CD 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/4.-CI-CD)
 
-# 5. Test
+# 5. Test Code
 [Test 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/5.-Test-Code)
 
 # 6. 시연 영상
