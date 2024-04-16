@@ -9,6 +9,13 @@
 <br>
 <br>
 
+### 📄 소프트웨어 아키텍쳐 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/.-Project-Information)  
+
+---
+
+<br>
+<br>
+
 ### 💻 FrontEnd [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/2.-FrontEnd) 
 
 ---
