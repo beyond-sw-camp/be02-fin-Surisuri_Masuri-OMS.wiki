@@ -1,19 +1,24 @@
-# 1. Project Information
-[프로젝트 정보 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/1.-Project-Information)
+## 📄 Project Information [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/1.-Project-Information)
+<br>
+<br>
 
-# 2. FrontEnd
-[ FrontEnd 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/2.-FrontEnd)
+## 💻 FrontEnd [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/2.-FrontEnd)
 
-# 3. BackEnd
-[ BackEnd 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/3.-BackEnd)
+<br>
+<br>
 
-# 4. CI/CD
-[ CI/CD 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/4.-CI-CD)
+## 🔧 BackEnd [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/3.-BackEnd)
 
-# 5. Test Code
-[Test 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/5.-Test-Code)
+<br>
+<br>
 
-# 6. 시연 영상
-[시연영상 바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/6.-%EC%8B%9C%EC%97%B0-%EC%98%81%EC%83%81)
+## 🔄 CI/CD [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/4.-CI-CD)
+<br>
+<br>
 
+## 🧪 Test Code [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/5.-Test-Code)
+<br>
+<br>
 
+## 🎥 시연 영상 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/6.-%EC%8B%9C%EC%97%B0-%EC%98%81%EC%83%81)<br>
+<br>
