@@ -42,17 +42,23 @@
 <br>
 <br>
 
-### 🧪 1차 스프린트 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/7.-1차-스프린트) 
+### 🔥1차 스프린트 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/7.-1차-스프린트) 
 
 ---
 
 <br>
 <br>
 
-### 🧪 2차 스프린트 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/8.-2차-스프린트) 
+### 🔥 2차 스프린트 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/8.-2차-스프린트) 
 
 ---
 
 <br>
 <br>
 
+### 🛠️ Tech Story [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/9.-Tech-Story) 
+
+---
+
+<br>
+<br>
