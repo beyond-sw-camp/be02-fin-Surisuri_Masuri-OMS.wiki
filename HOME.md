@@ -42,14 +42,14 @@
 <br>
 <br>
 
-### 🔥최초 기능 구현 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/7.-%EC%B5%9C%EC%B4%88-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84) 
+### 🔥 최초 기능 구현 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/7.-%EC%B5%9C%EC%B4%88-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84) 
 
 ---
 
 <br>
 <br>
 
-### 🔥 2차 스프린트 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/8.-2차-스프린트) 
+### 🔥 기능 개선 이후 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/8.-기능-개선-이후) 
 
 ---
 
