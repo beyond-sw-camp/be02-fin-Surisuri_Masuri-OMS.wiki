@@ -35,13 +35,6 @@
 <br>
 <br>
 
-### 🧪 Test Code [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/6.-Test-Code) 
-
----
-
-<br>
-<br>
-
 ### 🔥 최초 기능 구현 [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/7.-%EC%B5%9C%EC%B4%88-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84) 
 
 ---
