@@ -49,9 +49,3 @@
 <br>
 <br>
 
-### 🛠️ Tech Story [바로가기](https://github.com/beyond-sw-camp/be02-fin-Surisuri_Masuri-OMS/wiki/9.-Tech-Story) 
-
----
-
-<br>
-<br>
